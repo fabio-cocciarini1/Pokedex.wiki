@@ -1,7 +1,7 @@
 # Benvenuti nel pokedex!!📱
 [Prova questo](https://www.goodreads.com/book/show/475834.Beginning_Programming_for_Dummies)
 
-Requisiti
+[Requisiti](Requisiti)
 
 Responsabilità
 
